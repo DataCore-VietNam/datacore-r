@@ -1,9 +1,9 @@
 pandoc: 3.8.3
-pkgdown: 2.2.0
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   getting-started: getting-started.html
-last_built: 2026-06-02T07:07Z
+last_built: 2026-12-15T06:24Z
 urls:
   reference: https://datacore-vietnam.github.io/datacore-r/reference
   article: https://datacore-vietnam.github.io/datacore-r/articles
